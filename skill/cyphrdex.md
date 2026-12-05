@@ -14,7 +14,7 @@ lower the AMM fee), and a one-way exchange from the old CYPHR to the new one.
 | New CYPHR | `CYPHR@cyphrcoin`, `8,CYPHR` |
 | Old CYPHR | `CYPHR@tokencreate`, `8,CYPHR`. Accepted only by `cyphrmigrate` |
 | XPR | `XPR@eosio.token`, `4,XPR` |
-| Pools (Dec 2026) | pool `1`: CYPHR (side A) / XPR (side B). Read `pools` for new ones |
+| Pools (Dec 2026) | pool `1`: CYPHR (side A) / XPR (side B). More pairs will be added over time: always read `pools` and `tokens` |
 | Alcor pool of the new CYPHR | `swap.alcor` pool `12099`, CYPHR/XPR, 0.3% (see `alcor-dex.md`) |
 | Treasury (half of every swap fee) | `cyphrvault` |
 | Frontend | https://cyphrdex.com (`/swap`, `/dex`, `/stake`, `/migrate`) |
