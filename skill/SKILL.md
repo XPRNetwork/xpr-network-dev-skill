@@ -79,6 +79,7 @@ Load specialized modules based on your task:
 | `alcor-dex.md` | Order book + v3 AMM | Alcor order book, concentrated-liquidity AMM, OTC, multi-chain UX |
 | `defi-trading.md` | Trading bots/DeFi | Trading bot patterns, swap pools, DeFi strategies |
 | `simpledex.md` | Token launch & AMM | SimpleDEX swaps, bonding curves, token creation, graduation |
+| `cyphrdex.md` | CYPHR AMM & staking | CYPHRDEX swaps, stake-based fee tiers, liquidity, CYPHR staking, old → new CYPHR exchange |
 | `loan-protocol.md` | Lending protocol | LOAN protocol, supply, borrow, health factor (liquidation mechanics deliberately omitted) |
 | `oracles-randomness.md` | Price feeds & RNG | Oracle prices, verifiable random numbers |
 

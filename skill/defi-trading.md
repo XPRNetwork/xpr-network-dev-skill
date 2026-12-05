@@ -1119,4 +1119,5 @@ Each hop incurs the pool's exchange fee, making multi-hop trades more expensive.
 - **Oracle Feeds**: `oracles` contract on XPR Network
 - **Proton Swaps**: AMM pools at `proton.swaps` contract
 - **SimpleDEX**: Token launch + AMM at `simpledex` / `simplelaunch` — see `simpledex.md`
+- **CYPHRDEX**: CYPHR AMM, staking and old → new CYPHR exchange at `cyphrdex` / `cyphrstaking` / `cyphrmigrate` — see `cyphrdex.md`
 - **RPC Endpoints**: `proton.eosusa.io` (primary), `proton.protonuk.io`, `proton.cryptolions.io` (fallbacks)
